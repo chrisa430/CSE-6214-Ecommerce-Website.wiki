@@ -6,7 +6,7 @@
 **Risk:** Fourth team member did not meet with us.
 _Mitigation_: Escalate to Tirian and identify an additional team member.
 
-Future meeting minutes will follow the standard SCRUM format.
+**Future meeting minutes will follow the standard SCRUM format**
 
 The team decided on the following items:
 * E-commerce Website: The website will sell sports memorabilia. The name of the site is TBD
