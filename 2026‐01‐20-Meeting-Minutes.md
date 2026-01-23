@@ -3,7 +3,7 @@
   * Christopher Argyros
   * Darrell Hobson
 
-**Risk:** Fourth team member did not meet with us.
+**Risk:** Fourth team member did not meet with us for the initial planning session.
 _Mitigation_: Escalate to Tirian and identify an additional team member.
 
 **Future meeting minutes will follow the standard SCRUM format**
