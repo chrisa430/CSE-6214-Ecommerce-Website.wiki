@@ -1,4 +1,4 @@
-#Attendees:
+## Attendees:
 Christopher
 Wyatt
 Darrell
