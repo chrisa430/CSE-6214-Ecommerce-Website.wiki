@@ -3,6 +3,9 @@
 * Wyatt
 * Darrell
 
+**Risk:** Fourth team member did not meet with us for the initial planning session.
+_Mitigation_: Escalate to Tirian and identify an additional team member.
+
 # Summary:
 We received feedback for our SRS and will adjust accordingly.
 We need to add action sequences to each user story.
