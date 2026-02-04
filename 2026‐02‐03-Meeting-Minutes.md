@@ -12,6 +12,6 @@ We need to add action sequences to each user story.
 
 | Team Member | What did I accomplish last week? | What will I work on this week? |
 | --- | --- |--- |
-| Christopher Argyros | Completed title page srs, section 2 SRS, created GitHub repo, readme, created issues 38-77 | Update section 2 of SRS, action sequence for REQ-23 to 37 |
-| Wyatt Carter | Completed respective sections of SRS and made revisions | Adjust section 1 of SRS, actions sequence for REQ-38 to 51 |
-| Darrel Hobson | Completed SRS sections 3 and 4, created issues 1-37 | Adjust sections 3 and 4 of SRS, action sequence for REQ-1 to 22, 78 to 80 |
+| Christopher Argyros | Completed updates to section 2 of the SRS, created action sequences for  REQ-23 to REQ-37 | Create Use Case Diagrams, Sequence Diagrams, and Activity Diagrams for REQ-023 to REQ-037, REQ-070 to REQ-072 |
+| Wyatt Carter | Completed updates for section 1 of SRS, created actions sequences for REQ-38 to 51 | Create Use Case Diagrams, Sequence Diagrams, and Activity Diagrams for REQ-038 to REQ-051, REQ-052 to REQ-056, REQ-073 to REQ-077 |
+| Darrel Hobson | Completed updates to sections 3 and 4 of SRS, created action sequences for REQ-1 to 22, 78 to 80 | Create Use Case Diagrams, Sequence Diagrams, and Activity Diagrams for REQ-001 to REQ-022, REQ-057 to REQ-065, REQ-078 to REQ-080  |
