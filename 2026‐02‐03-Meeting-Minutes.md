@@ -1,6 +1,5 @@
 # Attendees:
 * Christopher
-* Wyatt
 * Darrell
 
 **Risk:** Fourth team member did not meet with us for the initial planning session.
