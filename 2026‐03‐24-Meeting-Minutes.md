@@ -4,7 +4,7 @@
 * Wyatt
 
 # Summary:
-We received our assignment to complete all skeleton pages, authentication, authorization, and inventory management.
+We were given instructions on features to finish and discussed things that would be needed from everyone to complete the Test Plan doc.
 
 | Team Member | What did I accomplish last week? | What will I work on this week? | Blockers? |
 | --- | --- |--- |--- |
