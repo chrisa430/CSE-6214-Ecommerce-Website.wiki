@@ -10,4 +10,4 @@ We were given instructions on features to finish and discussed things that would
 | --- | --- |--- |--- |
 | Christopher Argyros | Checkout implementation | Testing, and seller receiving payment | None |
 | Wyatt Carter | Created Test Plan Doc and added to SRS | Complete SRS update and complete Test Plan Document | None |
-| Darrel Hobson |  |  | None |
+| Darrel Hobson | Product Return Functionality; Codebase merge | Deploy to online environment; Configure email notifications | None |
