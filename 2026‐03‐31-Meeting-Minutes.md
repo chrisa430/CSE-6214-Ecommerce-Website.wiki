@@ -4,7 +4,7 @@
 * Wyatt
 
 # Summary:
-We were given feedback on our software and test plan .
+We were given feedback on our software and test plan.
 
 | Team Member | What did I accomplish last week? | What will I work on this week? | Blockers? |
 | --- | --- |--- |--- |
